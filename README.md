@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [Harshita-Kanal/Data-Structures-and-algorithms](https://github.com/Harshita-Kanal/Data-Structures-and-algorithms). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Data-Structures-and-algorithms
 ### Hello World! :wave:
 This repository will be my documentation while I learn Data structures and algorithms.
